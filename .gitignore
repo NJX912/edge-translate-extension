@@ -1,0 +1,13 @@
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+.claude/
+
+# 依赖（本插件无第三方依赖，保留以备将来）
+node_modules/
+
+# 本地配置（含邮箱 / API 密钥，不入库；请使用 config.example.js 作为模板）
+config.js
